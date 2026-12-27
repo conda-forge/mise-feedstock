@@ -1,5 +1,5 @@
 context:
-  version: "2026.12.19"
+  version: "2026.12.20"
   # upstream refs: https://github.com/jdx/mise/blob/main/scripts/build-tarball.sh & https://github.com/jdx/mise/blob/main/scripts/build-tarball.ps1
   base_features: native-tls,rustls-native-roots,vfox/vendored-lua
   extra_features: ${{ ",aws-lc-rs" if target_platform == "linux-armv7l" else "" }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/jdx/mise/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 6eab6f327c5e3ef0af8266291c7668edd90c7cdd01d492e371472b54f21abf97
+  sha256: d27e7108c47bc1070b2b67787b6d0bd131619948d1a1abb632e2a66cd668383e
 
 build:
   number: 0
